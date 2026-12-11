@@ -1,0 +1,8 @@
+1. Crie um repositório público com exatamente o mesmo nome do seu usuário GitHub.
+2. Extraia o ZIP e copie README.md e a pasta oculta .github para a raiz do repositório.
+3. No README, substitua SEU_USUARIO pelo seu login. Revise os dados profissionais, tecnologias e link antes de publicar. Adicione LinkedIn se desejar. Se preferir menos cards, remova as respectivas seções e os nomes no workflow.
+4. Faça commit dos arquivos na branch padrão. Abra Actions e habilite workflows se necessário.
+5. Execute manualmente Profile Dashboard e Contribution Snake usando Run workflow. Os SVGs serão gerados em assets. Os cards não aparecem até a primeira execução bem-sucedida. Se houver erro de permissão, confira Settings > Actions > General e as políticas da branch/organização.
+6. Os workflows usam o GITHUB_TOKEN automático com permissão de escrita no repositório. Revise as actions de terceiros e, para máxima segurança, fixe seus SHAs verificados antes de executar. Não insira tokens pessoais no README. Não execute este kit em repositório com dados sigilosos.
+7. Para mostrar contagens anônimas de contribuições privadas, ative Contribution settings > Private contributions no seu perfil, se desejar. A disponibilidade de dados para os cards varia conforme API/permissões. Os cards de linguagens representam repositórios públicos, não experiência total.
+8. Serviços externos de imagens do cabeçalho, badges e ícones podem ficar indisponíveis. Cards e animação são gerados no repositório; GitHub Actions pode atrasar ou desativar agendamentos por inatividade. Não foi executado em sua conta.

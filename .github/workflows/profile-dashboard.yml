@@ -1,0 +1,30 @@
+name: Profile Dashboard
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate dashboard cards
+        uses: seijikohara/profile-cards-action@v1.17.17
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: ${{ github.repository_owner }}
+          cards: overview,languages,contributions,momentum,composition,rhythm,lifetime,cadence,repositories,portfolio
+          output-dir: assets
+          themes: light,dark
+          palette: blue
+          language-limit: 12
+          commit: true
